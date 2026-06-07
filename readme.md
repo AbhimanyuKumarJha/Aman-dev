@@ -1,1 +1,1 @@
-This is the branch for aman
+This is the branch of the project where we will be working on the new features for the upcoming release. Please make sure to pull the latest changes from the main branch before starting your work. If you have any questions or need assistance, feel free to reach out to the team. Let's collaborate and make this release a success!
